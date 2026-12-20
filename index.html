@@ -28,540 +28,113 @@
       --font-body: 'Plus Jakarta Sans', sans-serif;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     html { scroll-behavior: smooth; }
-
-    body {
-      font-family: var(--font-body);
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
+    body { font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+    .container { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 
     /* NAV */
     header.nav {
-      position: sticky;
-      top: 0;
-      z-index: 40;
+      position: sticky; top: 0; z-index: 40;
       background: rgba(15, 17, 21, 0.85);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-soft);
     }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 64px;
-    }
-
-    .brand {
-      font-family: var(--font-serif);
-      font-size: 1.05rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      color: var(--gold-light);
-      text-decoration: none;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 18px;
-      align-items: center;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { font-family: var(--font-serif); font-size: 1.05rem; font-weight: 700; letter-spacing: 0.12em; color: var(--gold-light); text-decoration: none; }
+    .nav-links { display: flex; gap: 18px; align-items: center; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: color 0.2s; }
     .nav-links a:hover { color: var(--gold-light); }
 
     /* HERO */
-    .hero {
-      padding: 68px 0 48px;
-      text-align: center;
-    }
-
+    .hero { padding: 68px 0 48px; text-align: center; }
     .badge {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      background: var(--gold-soft);
-      color: var(--gold-light);
-      border: 1px solid var(--border);
-      margin-bottom: 18px;
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      background: var(--gold-soft); color: var(--gold-light); border: 1px solid var(--border); margin-bottom: 18px;
     }
-
-    .hero h1 {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      line-height: 1.18;
-      margin-bottom: 16px;
-      color: #ffffff;
-    }
-
+    .hero h1 { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.18; margin-bottom: 16px; color: #fff; }
     .hero h1 span { color: var(--gold-light); }
-
-    .hero p {
-      color: var(--muted);
-      max-width: 600px;
-      margin: 0 auto 28px;
-      font-size: 0.96rem;
-    }
+    .hero p { color: var(--muted); max-width: 600px; margin: 0 auto 28px; font-size: 0.96rem; }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 26px;
-      border-radius: 999px;
-      font-family: var(--font-body);
-      font-size: 0.85rem;
-      font-weight: 700;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 26px; border-radius: 999px; font-family: var(--font-body);
+      font-size: 0.85rem; font-weight: 700; text-decoration: none; border: none; cursor: pointer;
       transition: transform 0.2s ease, opacity 0.2s ease;
     }
-
     .btn:active { transform: scale(0.97); }
-
-    .btn-gold {
-      background: linear-gradient(135deg, #f1d48f 0%, #c89b3c 100%);
-      color: #14120c;
-      box-shadow: 0 10px 28px rgba(217, 178, 95, 0.22);
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--gold-light);
-      border: 1px solid var(--border);
-    }
+    .btn-gold { background: linear-gradient(135deg, #f1d48f 0%, #c89b3c 100%); color: #14120c; box-shadow: 0 10px 28px rgba(217, 178, 95, 0.22); }
+    .btn-outline { background: transparent; color: var(--gold-light); border: 1px solid var(--border); }
 
     /* SECTION */
     section { padding: 54px 0; }
-
-    .sec-head {
-      text-align: center;
-      margin-bottom: 34px;
-    }
-
-    .sec-head h2 {
-      font-family: var(--font-display);
-      font-size: clamp(1.65rem, 3.5vw, 2.2rem);
-      margin-bottom: 8px;
-    }
-
-    .sec-head p {
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
+    .sec-head { text-align: center; margin-bottom: 34px; }
+    .sec-head h2 { font-family: var(--font-display); font-size: clamp(1.65rem, 3.5vw, 2.2rem); margin-bottom: 8px; }
+    .sec-head p { color: var(--muted); font-size: 0.92rem; }
 
     /* PRICING */
-    .pricing-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
-
-    .price-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      border-radius: 22px;
-      padding: 30px 24px;
-      position: relative;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .price-card.featured {
-      border-color: var(--gold);
-      background: linear-gradient(180deg, #1d1b16 0%, #171a21 100%);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
-    }
-
-    .pop-tag {
-      position: absolute;
-      top: 18px;
-      right: 18px;
-      font-size: 0.68rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--gold);
-      color: #14120c;
-    }
-
-    .plan-name {
-      font-family: var(--font-serif);
-      font-size: 1.15rem;
-      letter-spacing: 0.08em;
-      color: var(--gold-light);
-      margin-bottom: 8px;
-    }
-
-    .plan-price {
-      font-size: 2rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-    }
-
-    .plan-desc {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-bottom: 20px;
-    }
-
-    .plan-features {
-      list-style: none;
-      margin-bottom: 24px;
-      flex: 1;
-    }
-
-    .plan-features li {
-      font-size: 0.86rem;
-      padding: 7px 0;
-      border-bottom: 1px dashed var(--border-soft);
-      color: #e4e6eb;
-    }
-
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .price-card { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 22px; padding: 30px 24px; position: relative; display: flex; flex-direction: column; }
+    .price-card.featured { border-color: var(--gold); background: linear-gradient(180deg, #1d1b16 0%, #171a21 100%); box-shadow: 0 16px 40px rgba(0,0,0,0.35); }
+    .pop-tag { position: absolute; top: 18px; right: 18px; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; padding: 4px 10px; border-radius: 999px; background: var(--gold); color: #14120c; }
+    .plan-name { font-family: var(--font-serif); font-size: 1.15rem; letter-spacing: 0.08em; color: var(--gold-light); margin-bottom: 8px; }
+    .plan-price { font-size: 2rem; font-weight: 800; margin-bottom: 6px; }
+    .plan-desc { font-size: 0.85rem; color: var(--muted); margin-bottom: 20px; }
+    .plan-features { list-style: none; margin-bottom: 24px; flex: 1; }
+    .plan-features li { font-size: 0.86rem; padding: 7px 0; border-bottom: 1px dashed var(--border-soft); color: #e4e6eb; }
     .plan-features li:last-child { border-bottom: none; }
 
     /* TABS */
-    .tabs {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 28px;
-      flex-wrap: wrap;
-    }
-
-    .tab-btn {
-      padding: 10px 22px;
-      border-radius: 999px;
-      border: 1px solid var(--border-soft);
-      background: var(--bg-card);
-      color: var(--muted);
-      font-family: var(--font-body);
-      font-size: 0.84rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-
-    .tab-btn.active {
-      background: var(--gold);
-      color: #14120c;
-      border-color: var(--gold);
-    }
+    .tabs { display: flex; justify-content: center; gap: 10px; margin-bottom: 28px; flex-wrap: wrap; }
+    .tab-btn { padding: 10px 22px; border-radius: 999px; border: 1px solid var(--border-soft); background: var(--bg-card); color: var(--muted); font-family: var(--font-body); font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    .tab-btn.active { background: var(--gold); color: #14120c; border-color: var(--gold); }
 
     /* TEMPLATES GRID */
-    .tpl-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 18px;
-    }
+    .tpl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+    .tpl-card { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s ease, border-color 0.25s ease; }
+    .tpl-card:hover { transform: translateY(-4px); border-color: var(--border); }
+    .tpl-thumb { height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 18px; position: relative; }
+    .tpl-tier { position: absolute; top: 12px; left: 12px; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; background: rgba(0,0,0,0.5); color: #fff; backdrop-filter: blur(4px); }
+    .tpl-thumb-title { font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; line-height: 1.2; }
+    .tpl-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .tpl-name { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
+    .tpl-sub { font-size: 0.8rem; color: var(--muted); margin-bottom: 12px; flex: 1; }
+    .tpl-price { font-size: 0.96rem; font-weight: 800; color: var(--gold-light); margin-bottom: 12px; }
+    .tpl-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .tpl-actions .btn { padding: 10px 12px; font-size: 0.78rem; border-radius: 12px; }
 
-    .tpl-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      border-radius: 20px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.25s ease, border-color 0.25s ease;
-    }
-
-    .tpl-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--border);
-    }
-
-    .tpl-thumb {
-      height: 150px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 18px;
-      position: relative;
-    }
-
-    .tpl-tier {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      font-size: 0.65rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(0, 0, 0, 0.5);
-      color: #fff;
-      backdrop-filter: blur(4px);
-    }
-
-    .tpl-thumb-title {
-      font-family: var(--font-display);
-      font-size: 1.45rem;
-      font-weight: 700;
-      line-height: 1.2;
-    }
-
-    .tpl-body {
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .tpl-name {
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .tpl-sub {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-bottom: 12px;
-      flex: 1;
-    }
-
-    .tpl-price {
-      font-size: 0.96rem;
-      font-weight: 800;
-      color: var(--gold-light);
-      margin-bottom: 12px;
-    }
-
-    .tpl-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-
-    .tpl-actions .btn {
-      padding: 10px 12px;
-      font-size: 0.78rem;
-      border-radius: 12px;
-    }
-
-    /* MODAL ORDER & PAYMENT */
-    .modal-overlay {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: rgba(0, 0, 0, 0.78);
-      backdrop-filter: blur(6px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      overflow-y: auto;
-    }
-
+    /* MODAL */
+    .modal-overlay { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,0.78); backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
     .modal-overlay.show { display: flex; }
+    .modal { width: min(560px, 100%); max-height: 92vh; overflow-y: auto; background: #171a21; border: 1px solid var(--border); border-radius: 24px; padding: 26px 22px; position: relative; }
+    .modal-close { position: absolute; top: 16px; right: 16px; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border-soft); background: #232732; color: #fff; font-size: 1.1rem; cursor: pointer; }
+    .modal h3 { font-family: var(--font-display); font-size: 1.45rem; margin-bottom: 4px; padding-right: 36px; }
+    .modal-meta { font-size: 0.82rem; color: var(--gold-light); margin-bottom: 18px; font-weight: 600; }
 
-    .modal {
-      width: min(560px, 100%);
-      max-height: 92vh;
-      overflow-y: auto;
-      background: #171a21;
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 26px 22px;
-      position: relative;
-    }
-
-    .modal-close {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      border: 1px solid var(--border-soft);
-      background: #232732;
-      color: #fff;
-      font-size: 1.1rem;
-      cursor: pointer;
-    }
-
-    .modal h3 {
-      font-family: var(--font-display);
-      font-size: 1.45rem;
-      margin-bottom: 4px;
-      padding-right: 36px;
-    }
-
-    .modal-meta {
-      font-size: 0.82rem;
-      color: var(--gold-light);
-      margin-bottom: 18px;
-      font-weight: 600;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .fg { margin-bottom: 12px; }
     .fg.full { grid-column: 1 / -1; }
-
-    label {
-      display: block;
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: #d6dae3;
-      margin-bottom: 5px;
-    }
-
-    input, textarea, select {
-      width: 100%;
-      padding: 11px 13px;
-      border-radius: 11px;
-      border: 1px solid var(--border-soft);
-      background: #0f1115;
-      color: #fff;
-      font-family: inherit;
-      font-size: 0.86rem;
-      outline: none;
-    }
-
-    input:focus, textarea:focus, select:focus {
-      border-color: var(--gold);
-    }
-
+    label { display: block; font-size: 0.75rem; font-weight: 600; color: #d6dae3; margin-bottom: 5px; }
+    input, textarea, select { width: 100%; padding: 11px 13px; border-radius: 11px; border: 1px solid var(--border-soft); background: #0f1115; color: #fff; font-family: inherit; font-size: 0.86rem; outline: none; }
+    input:focus, textarea:focus, select:focus { border-color: var(--gold); }
     textarea { min-height: 70px; resize: vertical; }
 
     /* PAYMENT BOX */
-    .pay-box {
-      background: #0f1115;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 16px;
-      margin: 16px 0;
-    }
-
-    .pay-title {
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--gold-light);
-      margin-bottom: 10px;
-    }
-
-    .pay-total {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 10px;
-      margin-bottom: 10px;
-      border-bottom: 1px dashed var(--border-soft);
-      font-size: 0.9rem;
-    }
-
-    .pay-total strong {
-      font-size: 1.15rem;
-      color: var(--gold-light);
-    }
-
-    .ewallet-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      background: #171a21;
-      padding: 11px 13px;
-      border-radius: 12px;
-      border: 1px solid var(--border-soft);
-    }
-
-    .ewallet-num {
-      font-size: 1.05rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-    }
-
-    .ewallet-label {
-      font-size: 0.72rem;
-      color: var(--muted);
-    }
-
-    .copy-mini {
-      padding: 7px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--gold);
-      background: transparent;
-      color: var(--gold-light);
-      font-size: 0.74rem;
-      font-weight: 700;
-      cursor: pointer;
-      white-space: nowrap;
-    }
+    .pay-box { background: #0f1115; border: 1px solid var(--border); border-radius: 16px; padding: 16px; margin: 16px 0; }
+    .pay-title { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-light); margin-bottom: 10px; }
+    .pay-total { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px dashed var(--border-soft); font-size: 0.9rem; }
+    .pay-total strong { font-size: 1.15rem; color: var(--gold-light); }
+    .ewallet-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #171a21; padding: 11px 13px; border-radius: 12px; border: 1px solid var(--border-soft); }
+    .ewallet-num { font-size: 1.05rem; font-weight: 800; letter-spacing: 0.04em; }
+    .ewallet-label { font-size: 0.72rem; color: var(--muted); }
+    .copy-mini { padding: 7px 12px; border-radius: 999px; border: 1px solid var(--gold); background: transparent; color: var(--gold-light); font-size: 0.74rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
 
     /* TOAST */
-    #toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
-      transform: translateX(-50%) translateY(20px);
-      z-index: 200;
-      background: var(--gold);
-      color: #14120c;
-      font-size: 0.8rem;
-      font-weight: 700;
-      padding: 10px 20px;
-      border-radius: 999px;
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.25s ease;
-    }
+    #toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px); z-index: 200; background: var(--gold); color: #14120c; font-size: 0.8rem; font-weight: 700; padding: 10px 20px; border-radius: 999px; opacity: 0; pointer-events: none; transition: all 0.25s ease; }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    #toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    footer {
-      text-align: center;
-      padding: 36px 20px 54px;
-      border-top: 1px solid var(--border-soft);
-      color: var(--muted);
-      font-size: 0.82rem;
-    }
+    footer { text-align: center; padding: 36px 20px 54px; border-top: 1px solid var(--border-soft); color: var(--muted); font-size: 0.82rem; }
 
     @media (max-width: 540px) {
       .form-grid { grid-template-columns: 1fr; }
@@ -570,28 +143,18 @@
 
     /* ADD-ON CHECKBOXES */
     .addon-list { display: grid; gap: 8px; margin-top: 6px; }
-    .addon-item {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      background: #0f1115; border: 1px solid var(--border-soft); border-radius: 11px;
-      padding: 10px 12px; cursor: pointer; font-size: 0.82rem; transition: border-color 0.2s;
-    }
+    .addon-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #0f1115; border: 1px solid var(--border-soft); border-radius: 11px; padding: 10px 12px; cursor: pointer; font-size: 0.82rem; transition: border-color 0.2s; }
     .addon-item:hover { border-color: var(--border); }
     .addon-left { display: flex; align-items: center; gap: 9px; }
     .addon-item input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--gold); margin: 0; }
     .addon-price { color: var(--gold-light); font-weight: 700; white-space: nowrap; }
 
-    /* TESTIMONI / PORTOFOLIO */
-    .testi-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;
-    }
-    .testi-card {
-      background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 18px;
-      padding: 20px; display: flex; flex-direction: column; gap: 10px;
-    }
+    /* TESTIMONI */
+    .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .testi-card { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
     .testi-stars { color: var(--gold-light); font-size: 0.85rem; letter-spacing: 0.1em; }
     .testi-text { font-size: 0.85rem; color: #e4e6eb; font-style: italic; flex: 1; }
     .testi-author { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
-
   </style>
 </head>
 <body>
@@ -609,7 +172,6 @@
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero container">
       <div class="badge">Undangan Pernikahan Digital</div>
       <h1>Pilih Tema, Isi Data,<br><span>Langsung Jadi</span></h1>
@@ -620,11 +182,10 @@
       </div>
     </section>
 
-    <!-- PAKET -->
     <section id="paket" class="container">
       <div class="sec-head">
         <h2>Pilihan Paket</h2>
-        <p>Harga bisa kamu sesuaikan lagi kapan saja di kode JavaScript.</p>
+        <p>Pilih paket terbaik sesuai konsep dan kebutuhan acaramu.</p>
       </div>
       <div class="pricing-grid">
         <div class="price-card">
@@ -661,7 +222,6 @@
       </div>
     </section>
 
-    <!-- KATALOG TEMA -->
     <section id="katalog" class="container">
       <div class="sec-head">
         <h2>Katalog Tema</h2>
@@ -677,7 +237,6 @@
       <div class="tpl-grid" id="tplGrid"></div>
     </section>
 
-    <!-- TESTIMONI -->
     <section id="testimoni" class="container">
       <div class="sec-head">
         <h2>Kata Klien Kami</h2>
@@ -686,7 +245,7 @@
       <div class="testi-grid">
         <div class="testi-card">
           <div class="testi-stars">★★★★★</div>
-          <p class="testi-text">"Temanya mewah banget, terutama yang Royal Ivory & Gold. Tamu banyak yang muji karena dibuka dari HP enteng dan musiknya langsung jalan."</p>
+          <p class="testi-text">"Temanya mewah banget, terutama yang Royal Ivory &amp; Gold. Tamu banyak yang muji karena dibuka dari HP enteng dan musiknya langsung jalan."</p>
           <div class="testi-author">— Rina &amp; Dimas · Paket Luxury</div>
         </div>
         <div class="testi-card">
@@ -702,7 +261,6 @@
       </div>
     </section>
 
-    <!-- FAQ -->
     <section id="faq" class="container">
       <div class="sec-head">
         <h2>FAQ &amp; Ketentuan</h2>
@@ -857,79 +415,19 @@
     const ADMIN_WA = "6281311313660";
     const PAY_NUMBER = "081311313660";
 
-    const PRICES = {
-      basic: 50000,
-      luxury: 75000
-    };
+    const PRICES = { basic: 50000, luxury: 75000 };
 
     const TEMPLATES = [
-      {
-        id: "sage",
-        tier: "basic",
-        name: "Sage Green & Botanical",
-        desc: "Nuansa hijau sage & krem hangat yang kalem.",
-        file: "tema-sage-green.html",
-        bg: "linear-gradient(135deg, #dce4d7 0%, #6e8268 100%)",
-        color: "#2b3528"
-      },
-      {
-        id: "mono",
-        tier: "basic",
-        name: "Minimalis Modern / Monokrom",
-        desc: "Hitam-putih editorial yang clean & rapi.",
-        file: "tema-minimalis-monokrom.html",
-        bg: "linear-gradient(135deg, #f4f4f4 0%, #2b2b2b 100%)",
-        color: "#111111"
-      },
-      {
-        id: "maroon",
-        tier: "basic",
-        name: "Elegan Adat Maroon & Gold",
-        desc: "Nuansa maroon gelap dengan aksen emas klasik.",
-        file: "tema-elegan-maroon-gold.html",
-        bg: "linear-gradient(135deg, #6b1d28 0%, #2d080e 100%)",
-        color: "#f6e7c1"
-      },
-      {
-        id: "midnight",
-        tier: "basic",
-        name: "Midnight Starry Night",
-        desc: "Tema malam biru tua dengan partikel bintang emas.",
-        file: "tema-midnight-starry.html",
-        bg: "linear-gradient(135deg, #1a2d52 0%, #090f1d 100%)",
-        color: "#f3d284"
-      },
-      {
-        id: "royal-ivory",
-        tier: "luxury",
-        name: "Royal Ivory & Champagne Gold",
-        desc: "Curtain reveal, arch monogram, dock & slider mewah.",
-        file: "luxury-royal-ivory-gold.html",
-        bg: "linear-gradient(135deg, #fffdf9 0%, #e6d3ad 100%)",
-        color: "#5b4114"
-      },
-      {
-        id: "obsidian",
-        tier: "luxury",
-        name: "Midnight Obsidian & Gold",
-        desc: "Hitam obsidian mewah beraksen emas, cocok malam hari.",
-        file: "luxury-obsidian-gold.html",
-        bg: "linear-gradient(135deg, #1e1e26 0%, #050507 100%)",
-        color: "#e5c158"
-      },
-      {
-        id: "emerald",
-        tier: "luxury",
-        name: "Emerald Velvet & Gold",
-        desc: "Hijau zamrud beludru eksklusif dengan animasi lengkap.",
-        file: "luxury-emerald-gold.html",
-        bg: "linear-gradient(135deg, #134e3e 0%, #061f18 100%)",
-        color: "#e2bd62"
-      }
+      { id: "sage", tier: "basic", name: "Sage Green & Botanical", desc: "Nuansa hijau sage & krem hangat yang kalem.", file: "tema-sage-green.html", bg: "linear-gradient(135deg, #dce4d7 0%, #6e8268 100%)", color: "#2b3528" },
+      { id: "mono", tier: "basic", name: "Minimalis Modern / Monokrom", desc: "Hitam-putih editorial yang clean & rapi.", file: "tema-minimalis-monokrom.html", bg: "linear-gradient(135deg, #f4f4f4 0%, #2b2b2b 100%)", color: "#111111" },
+      { id: "maroon", tier: "basic", name: "Elegan Adat Maroon & Gold", desc: "Nuansa maroon gelap dengan aksen emas klasik.", file: "tema-elegan-maroon-gold.html", bg: "linear-gradient(135deg, #6b1d28 0%, #2d080e 100%)", color: "#f6e7c1" },
+      { id: "midnight", tier: "basic", name: "Midnight Starry Night", desc: "Tema malam biru tua dengan partikel bintang emas.", file: "tema-midnight-starry.html", bg: "linear-gradient(135deg, #1a2d52 0%, #090f1d 100%)", color: "#f3d284" },
+      { id: "royal-ivory", tier: "luxury", name: "Royal Ivory & Champagne Gold", desc: "Curtain reveal, arch monogram, dock & slider mewah.", file: "luxury-royal-ivory-gold.html", bg: "linear-gradient(135deg, #fffdf9 0%, #e6d3ad 100%)", color: "#5b4114" },
+      { id: "obsidian", tier: "luxury", name: "Midnight Obsidian & Gold", desc: "Hitam obsidian mewah beraksen emas, cocok malam hari.", file: "luxury-obsidian-gold.html", bg: "linear-gradient(135deg, #1e1e26 0%, #050507 100%)", color: "#e5c158" },
+      { id: "emerald", tier: "luxury", name: "Emerald Velvet & Gold", desc: "Hijau zamrud beludru eksklusif dengan animasi lengkap.", file: "luxury-emerald-gold.html", bg: "linear-gradient(135deg, #134e3e 0%, #061f18 100%)", color: "#e2bd62" }
     ];
 
     const fmtRupiah = (n) => "Rp " + n.toLocaleString("id-ID");
-
     const grid = document.getElementById("tplGrid");
     const modal = document.getElementById("orderModal");
     let selectedTpl = null;
@@ -956,9 +454,7 @@
     }
 
     function filterThemes(tier) {
-      document.querySelectorAll(".tab-btn").forEach(b => {
-        b.classList.toggle("active", b.dataset.filter === tier);
-      });
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.filter === tier));
       renderGrid(tier);
       document.getElementById("katalog").scrollIntoView({ behavior: "smooth" });
     }
@@ -990,9 +486,7 @@
       return total;
     }
 
-    document.querySelectorAll(".addon-cb").forEach(cb => {
-      cb.addEventListener("change", updateOrderTotal);
-    });
+    document.querySelectorAll(".addon-cb").forEach(cb => cb.addEventListener("change", updateOrderTotal));
 
     function openOrder(id) {
       selectedTpl = TEMPLATES.find(t => t.id === id);
@@ -1006,9 +500,7 @@
     }
 
     document.getElementById("closeModal").addEventListener("click", () => modal.classList.remove("show"));
-    modal.addEventListener("click", (e) => {
-      if (e.target === modal) modal.classList.remove("show");
-    });
+    modal.addEventListener("click", (e) => { if (e.target === modal) modal.classList.remove("show"); });
 
     function showToast(msg) {
       const t = document.getElementById("toast");
@@ -1055,8 +547,7 @@
         `Pembayaran ke *${PAY_NUMBER}* (DANA/GoPay/ShopeePay). Bukti transfer saya lampirkan setelah pesan ini.`
       ].join("\n");
 
-      const waUrl = `https://wa.me/${ADMIN_WA}?text=${encodeURIComponent(msg)}`;
-      window.open(waUrl, "_blank", "noopener");
+      window.open(`https://wa.me/${ADMIN_WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
       showToast("Membuka WhatsApp...");
     });
 
